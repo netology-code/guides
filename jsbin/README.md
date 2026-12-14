@@ -49,7 +49,7 @@
 ![Common](../img/jsbin-common-find.png)
 
 5. Скопируйте адрес стилей https://github.com/netology-code/html-2-homeworks/blob/master/flex-elements-positioning/fixed-menu/css/styles-common.css и замените в адресе начало пути https://github.com/netology-code/html-2-homeworks/blob/master/ на путь в гитхабпейджес https://netology-code.github.io/   
-То есть адрес получится (https://netology-code.github.io/путь_до_стиля)- https://netology-code.github.io/html-2-homeworks/flex-elements-positioning/fixed-menu/css/styles-common.css
+То есть адрес получится https://netology-code.github.io/путь_до_стиля -> https://netology-code.github.io/html-2-homeworks/flex-elements-positioning/fixed-menu/css/styles-common.css
 
 7. Откройте ссылку и убедитесь, что там находятся стили
 
